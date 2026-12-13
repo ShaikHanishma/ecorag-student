@@ -1,0 +1,8 @@
+{
+  "name": "EcoRAG Student",
+  "description": "Apple-quality eco-friendly educational website with 11-Step Presentation Demo Mode for Engineers' Day, Offline PDF RAG, Online Study Hub, Interactive Architecture Flow with animated glowing leaves, Smart Quizzes, 5-Tier Eco Achievements, and /judge Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
